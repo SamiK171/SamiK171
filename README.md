@@ -2,16 +2,7 @@
 
 **Who Am I?** 🤔
 
-My name is Sami Khan, and I am an Aspiring Software Engineer, currently specializing in Computer Science at the University of Toronto. Programming has been a hobby of mine since childhood, and I enjoy using it to develop real-world solutions, curate my personal interests, and experiment with new technologies! 
-
-**Technical Toolkit 💻:**
-- Languages: Python, Java 
-- Data & Persistence: SQL, MySQL, Database Design
-- Data Management & Tools: Microsoft Excel, Microsoft Access
-
-**What I Build 🧑‍💻**:
-- Software Architecture 🖥️: Designing systems with a heavy emphasis on class design, data encapsulation and managing tradeoffs.
-- Data-Driven Tools 📊: Developing analytical applications, connecting back-end logic with structured SQL databases, and optimizing application performance.
+My name is Sami Khan, a Software Developer currently specializing in Computer Science at the University of Toronto. My focus pertains to backend engineering and developing projects that intersect different industries with SWE such as business management, sports & more.
 
 **Projects:**
 - Burnout Beacon 🔋🪫
